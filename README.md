@@ -18,13 +18,13 @@ No build step or package installation is required. You can open `Al-Madrasa.html
 python -m http.server 8000
 ```
 
-Then open [http://localhost:8000/Al-Madrasa.html](http://localhost:8000/Al-Madrasa.html). The Arabic page is at `/ar/Al-Madrasa.html`.
+Then open [http://localhost:8000/index.html](http://localhost:8000/Al-Madrasa.html). The Arabic page is at `/ar/Al-Madrasa.html`.
 
 ## Project structure
 
 ```text
 .
-├── Al-Madrasa.html       # English home page
+├── index.html       # English home page
 ├── ar/
 │   └── Al-Madrasa.html   # Arabic home page
 ├── css/
